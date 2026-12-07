@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/soundwalk-festival/sw.js', { scope: '/soundwalk-festival/' })})}
